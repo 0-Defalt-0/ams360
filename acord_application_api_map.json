@@ -1,0 +1,46 @@
+{
+  "workflow_name": "acord_application",
+  "mapped_steps": [
+    {
+      "step_id": "customer_search",
+      "type": "desktop",
+      "api_calls": [
+        {
+          "api_call": {
+            "method": "POST",
+            "url": "https://www.ams360.com/v2512561/NextGen/Customer/GetGridData",
+            "required_parameters": {
+              "SearchText": "Automotive Fleet Maintenance",
+              "MaximumRecords": "100",
+              "SearchBy": "N",
+              "SearchByMoreSelection": "",
+              "x-SearchByMoreSelection": "",
+              "IncludeAgencyCustomers": "true",
+              "IncludeBrokerCustomers": "true",
+              "CustomerStatus": "ALL",
+              "IncludeCustomers": "true",
+              "IncludeProspects": "true",
+              "IncludeSuspects": "true",
+              "ScopeCustomer": "true",
+              "ScopeDBAName": "true",
+              "ScopeNamedInsureds": "true",
+              "ScopeDependents": "true",
+              "ScopeContacts": "true",
+              "ScopeClaimant": "true",
+              "ScopeXRef": "true",
+              "ScopeDriverName": "true",
+              "ScopeCertHolderName": "true",
+              "ScopeCustomerStandard": "true",
+              "ScopeCustomerMaster": "true",
+              "ScopeCustomerSub": "true",
+              "ScopeCustomerAccessLimit": "false",
+              "MatchOn": "P",
+              "AutoOpenOnSingleSearchResult": "true",
+              "ColorInactiveForeground": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

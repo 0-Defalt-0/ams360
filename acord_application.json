@@ -1,0 +1,182 @@
+{
+  "path": [
+    {
+      "type": "web",
+      "edges": {
+        "conditional": "",
+        "next_steps": [
+          {
+            "condition": "",
+            "next_step_id": "customer_search",
+            "next_step_actions": {}
+          }
+        ]
+      },
+      "special_case": "login",
+      "section_id": null,
+      "repetitive": false,
+      "step_id": "login_setup"
+    },
+    {
+      "type": "desktop",
+      "section": "Customer Center - Search",
+      "edges": {
+        "conditional": "",
+        "next_steps": [
+          {
+            "condition": "",
+            "next_step_id": "policy_dashboard",
+            "next_step_actions": {
+              "type": "search_and_click",
+              "identifier": "Automotive Fleet Maintenance",
+              "auto_id": "customer_search_grid",
+              "click_type": "single"
+            }
+          }
+        ]
+      },
+      "special_case": "",
+      "section_id": null,
+      "repetitive": false,
+      "step_id": "customer_search"
+    },
+    {
+      "type": "desktop",
+      "section": "Policy Dashboard",
+      "edges": {
+        "conditional": "",
+        "next_steps": [
+          {
+            "condition": "",
+            "next_step_id": "eform_manager_create_application",
+            "next_step_actions": {
+              "type": "click",
+              "identifier": "eForms Manager",
+              "auto_id": "sidebar_eforms_link",
+              "click_type": "single"
+            }
+          }
+        ]
+      },
+      "special_case": "expand_sidebar",
+      "section_id": null,
+      "repetitive": false,
+      "step_id": "policy_dashboard"
+    },
+    {
+      "type": "desktop",
+      "section": "eForms Manager - Create Application",
+      "edges": {
+        "conditional": "",
+        "next_steps": [
+          {
+            "condition": "",
+            "next_step_id": "system_message",
+            "next_step_actions": {
+              "type": "click",
+              "identifier": "Create",
+              "auto_id": "eform_create_btn",
+              "depends_on": "checkbox_selection",
+              "click_type": "single"
+            }
+          }
+        ]
+      },
+      "special_case": "select_form_version",
+      "section_id": null,
+      "repetitive": false,
+      "step_id": "eform_manager_create_application"
+    },
+    {
+      "type": "desktop",
+      "section": "System Message - Overwrite Warning",
+      "edges": {
+        "conditional": "",
+        "next_steps": [
+          {
+            "condition": "",
+            "next_step_id": "eform_manager_view",
+            "next_step_actions": {
+              "type": "click",
+              "identifier": "OK",
+              "auto_id": "msg_overwrite_ok",
+              "click_type": "single"
+            }
+          }
+        ]
+      },
+      "special_case": "popup_handling",
+      "section_id": null,
+      "repetitive": false,
+      "step_id": "system_message"
+    },
+    {
+      "type": "desktop",
+      "section": "eForms Manager - Viewer",
+      "edges": {
+        "conditional": "",
+        "next_steps": [
+          {
+            "condition": "",
+            "next_step_id": "activiy_suspense",
+            "next_step_actions": {
+              "type": "navigate",
+              "identifier": "Review Forms",
+              "click_type": "none"
+            }
+          }
+        ]
+      },
+      "special_case": "tree_navigation",
+      "section_id": null,
+      "repetitive": false,
+      "step_id": "eform_manager_view"
+    },
+    {
+      "type": "desktop",
+      "section": "Activity / Suspense",
+      "edges": {
+        "conditional": "",
+        "next_steps": [
+          {
+            "condition": "",
+            "next_step_id": "eform_manage",
+            "next_step_actions": {
+              "type": "click",
+              "identifier": "Attachments",
+              "depends_on": "activity_suspense",
+              "click_type": "single"
+            }
+          }
+        ]
+      },
+      "special_case": "",
+      "section_id": "activity_suspense_header_information",
+      "repetitive": false,
+      "step_id": "activiy_suspense"
+    },
+    {
+      "type": "desktop",
+      "section": "eForms Manager - Output (Email/Print)",
+      "edges": {
+        "conditional": "",
+        "next_steps": [
+          {
+            "condition": "",
+            "next_step_id": null,
+            "next_step_actions": {
+              "type": "click",
+              "identifier": "Email",
+              "auto_id": "toolbar_email_btn",
+              "click_type": "single"
+            }
+          }
+        ]
+      },
+      "special_case": "",
+      "section_id": "eForm_Manager_Print_Options",
+      "repetitive": false,
+      "step_id": "eform_manager"
+    }
+  ]
+}

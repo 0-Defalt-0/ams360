@@ -1,0 +1,403 @@
+{
+  "sections": [
+    {
+      "section_id": "grouping_options",
+      "type": "web",
+      "name": "Grouping Options",
+      "inputs": [
+        {
+          "type": "click",
+          "identifier": "Create Button (Top Right)",
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Policy Information",
+          "options": [true],
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "click",
+          "identifier": "Select All Button",
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "click",
+          "identifier": "Clear All Button",
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Select",
+          "options": [true],
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Line of Business ",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Default Application",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": "list"
+        },
+        {
+          "type": "text",
+          "identifier": "Version ",
+          "required": false,
+          "selector": "",
+          "format": "date:MM/YYYY"
+        }
+      ]
+    },
+    {
+      "section_id": "eForm_Manager_Print_Options",
+      "type": "web",
+      "name": "eForm Manager Print Options",
+      "inputs": [
+        {
+          "type": "checkbox",
+          "identifier": "Print Selection - Form Only",
+          "options": [true],
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Print Selection - Form, Overflow, and Attachments",
+          "options": [true],
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Grouping - Create separate PDF file(s)",
+          "options": [true],
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Date Range - From Date",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": "MM/DD/YY"
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Date Range - To Date",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": "MM/DD/YY"
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Quick Select - All Unprinted",
+          "options": [true],
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Quick Select - Certificates Only",
+          "options": [true],
+          "required": false,
+          "selector": "",
+          "format": ""
+        }
+      ]
+    },
+    {
+      "section_id": "activity_suspense_header_information",
+      "type": "web",
+      "name": "Activity / Suspense - Header Information",
+      "inputs": [
+        {
+          "type": "dropdown",
+          "identifier": "Center",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Name",
+          "required": true,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Policy",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "click",
+          "identifier": "Select Multiple Button",
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Effective Date ",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Company",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Claim",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "click",
+          "identifier": "Search Button (Claim)",
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "click",
+          "identifier": "Search Button (Name)",
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Create Activity ",
+          "options": [true],
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Action",
+          "required": true,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Date (Activity)",
+          "required": false,
+          "selector": "",
+          "format": "MM/DD/YYYY"
+        },
+        {
+          "type": "text",
+          "identifier": "Time",
+          "required": false,
+          "selector": "",
+          "format": "HH:MM AM/PM"
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Group Type",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Group Name",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "click",
+          "identifier": "Group Setup Button",
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Attachments Count Link",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Description (Activity)",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Create Suspense Checkbox",
+          "options": [true],
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "To (Suspense)",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "CC (Suspense)",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Action (Suspense)",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "# Days",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Due Date",
+          "required": false,
+          "selector": "",
+          "format": "MM/DD/YYYY"
+        },
+        {
+          "type": "text",
+          "identifier": "Edit (Suspense)",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "dropdown",
+          "identifier": "Priority",
+          "required": false,
+          "options": [],
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Complete Checkbox",
+          "options": [true],
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Description (Suspense)",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Entered By",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Entered Date",
+          "required": false,
+          "selector": "",
+          "format": "MM/DD/YYYY"
+        },
+        {
+          "type": "text",
+          "identifier": "Completed By",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "text",
+          "identifier": "Completed Date",
+          "required": false,
+          "selector": "",
+          "format": "MM/DD/YYYY"
+        },
+        {
+          "type": "text",
+          "identifier": "Last Exported",
+          "required": false,
+          "selector": "",
+          "format": "MM/DD/YYYY"
+        },
+        {
+          "type": "text",
+          "identifier": "Times Rescheduled",
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "checkbox",
+          "identifier": "Personal Suspense Checkbox",
+          "options": [true],
+          "required": false,
+          "selector": "",
+          "format": ""
+        },
+        {
+          "type": "click",
+          "identifier": "Create Task Button",
+          "required": false,
+          "selector": ""
+        },
+        {
+          "type": "click",
+          "identifier": "Create Appointment Button",
+          "required": false,
+          "selector": ""
+        }
+      ]
+    }
+  ]
+}
